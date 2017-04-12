@@ -2,6 +2,7 @@
 
 ## v0.2.0
 * 在PROTOCOL中新增Abstract类，便于编写业务请求的POJO
+* 用XML替代在代码中的Bean Annotation,提供更强的灵活性
 * 统一规范业务场景接口命名
 * 修复日志清理任务执行时间错误的BUG
 * 调整部分SQL使其使用合理的字符集
